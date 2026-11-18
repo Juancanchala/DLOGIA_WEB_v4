@@ -27,9 +27,11 @@
 /* Logo */
 .nav-logo {
   font-family: var(--fd);
-  font-size: 19px;
+  font-stretch: var(--fd-stretch);
+  font-size: 24px;
   font-weight: 800;
-  letter-spacing: -0.02em;
+  letter-spacing: 0;
+  text-transform: uppercase;
   color: var(--text);
   display: flex;
   align-items: center;
@@ -47,6 +49,9 @@
 @keyframes char-in {
   to { opacity: 1; transform: translateY(0); }
 }
+@media (prefers-reduced-motion: reduce) {
+  .nav-logo .char { animation: none; opacity: 1; transform: none; }
+}
 
 /* Links */
 .nav-links {
@@ -54,9 +59,11 @@
   gap: 28px;
 }
 .nav-links a {
-  font-size: 13px;
+  font-family: var(--fm);
+  font-size: 11.5px;
+  text-transform: uppercase;
   color: var(--muted);
-  letter-spacing: 0.02em;
+  letter-spacing: 0.04em;
   transition: color var(--t-fast);
   position: relative;
 }
@@ -76,8 +83,8 @@
 /* CTA */
 .nav-cta {
   font-size: 13px;
-  font-weight: 500;
-  padding: 8px 18px;
+  font-weight: 600;
+  padding: 9px 16px;
   background: var(--accent);
   color: #fff;
   border-radius: var(--r-sm);

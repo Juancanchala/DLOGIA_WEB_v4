@@ -13,13 +13,14 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/hero-data-1536.webp" imagesrcset="assets/hero-data-900.webp 900w, assets/hero-data-1536.webp 1536w" imagesizes="(max-width: 920px) 100vw, 45vw">
 
   <!-- Styles -->
-  <link rel="stylesheet" href="css/tokens.css?v=5">
-  <link rel="stylesheet" href="css/nav.css?v=5">
-  <link rel="stylesheet" href="css/hero.css?v=5">
-  <link rel="stylesheet" href="css/sections.css?v=6">
+  <link rel="stylesheet" href="css/tokens.css?v=6">
+  <link rel="stylesheet" href="css/nav.css?v=6">
+  <link rel="stylesheet" href="css/hero.css?v=6">
+  <link rel="stylesheet" href="css/sections.css?v=7">
   <link rel="stylesheet" href="css/chat.css?v=5">
   <link rel="stylesheet" href="css/agent-preview.css?v=1">
 </head>
@@ -32,7 +33,7 @@
      NAVIGATION
 ══════════════════════════════════ -->
 <nav id="nav">
-  <a href="#" class="nav-logo">
+  <a href="#" class="nav-logo" translate="no">
     <img src="assets/1logo-dlogia.png" alt="D'LOGIA" class="nav-logo-img" onerror="this.style.display='none'">
     <span class="nav-logo-text">D<span class="apostrophe">'</span>LOGIA</span>
   </a>
@@ -65,76 +66,83 @@
      HERO
 ══════════════════════════════════ -->
 <section id="hero">
-  <div class="hero-grid"></div>
-  <div class="hero-glow hero-glow--1"></div>
-  <div class="hero-glow hero-glow--2"></div>
+  <!-- Swiss 12-col grid guides -->
+  <div class="hero-cols" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 
-  <div class="hero-content">
-    <div class="hero-eyebrow">Disponible para proyectos</div>
+  <!-- Index row (metadata) -->
+  <div class="hero-index" aria-hidden="true">
+    <span class="hero-index__live">Disponible para proyectos</span>
+    <span>Datos / Lógica / IA</span>
+    <span>Medellín, CO — 6.25°N 75.56°W</span>
+    <span>Data AI Engineering &amp; BI</span>
+  </div>
 
-    <h1 class="hero-title">
-      <span class="t1">Convierte tus datos</span>
-      <span class="t2">en decisiones con IA</span>
-      <span class="t3">— en días, no meses.</span>
+  <div class="hero-main">
+    <!-- figure first in DOM so the headline paints on top of it -->
+    <figure class="hero-figure">
+      <picture>
+        <source type="image/webp"
+                srcset="assets/hero-data-900.webp 900w, assets/hero-data-1536.webp 1536w"
+                sizes="(max-width: 920px) 100vw, 45vw">
+        <img src="assets/hero-data-1536.jpg" width="1536" height="1024"
+             alt="Datos dispersos que fluyen en líneas violeta hacia dashboards con gráficos sobre un portátil"
+             fetchpriority="high">
+      </picture>
+      <figcaption>
+        <span>Fig. 01 — Del dato crudo a la decisión</span>
+        <span>Ingesta → Modelo → Dashboard</span>
+        <span>Visual: <span translate="no">D<span class="apostrophe">'</span>LOGIA</span></span>
+      </figcaption>
+    </figure>
+
+    <h1 class="hero-title" aria-label="Convierte tus datos en decisiones oportunas, en tiempo real.">
+      <span class="hero-title__line" aria-hidden="true">Tus datos</span>
+      <span class="hero-title__line hero-title__line--accent" aria-hidden="true"><span class="hero-arrow"><svg viewBox="0 0 100 100"><path d="M12 50H82M50 18L82 50L50 82" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/></svg></span>decisiones</span>
+      <span class="hero-title__line" aria-hidden="true">en tiempo real.</span>
     </h1>
+  </div>
 
-    <p class="hero-sub">
-      Dashboards, <strong>automatización y agentes inteligentes</strong> para empresas que quieren dejar de operar a ciegas y tomar decisiones con información real.
-    </p>
-
-    <!-- Segmentation -->
-    <div class="hero-segment">
-      <div class="hero-segment__label">¿Reconoces tu empresa aquí?</div>
-      <div class="hero-segment__item">
-        <div class="hero-segment__check">
-          <svg width="10" height="8" viewBox="0 0 10 8" fill="none">
-            <path d="M1 4l3 3 5-6" stroke="#00d4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </div>
-        Tu información está en Excel y nadie sabe qué pasa en tiempo real
-      </div>
-      <div class="hero-segment__item">
-        <div class="hero-segment__check">
-          <svg width="10" height="8" viewBox="0 0 10 8" fill="none">
-            <path d="M1 4l3 3 5-6" stroke="#00d4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </div>
-        Tu equipo pierde horas en reportes manuales que podrían ser automáticos
-      </div>
-      <div class="hero-segment__item">
-        <div class="hero-segment__check">
-          <svg width="10" height="8" viewBox="0 0 10 8" fill="none">
-            <path d="M1 4l3 3 5-6" stroke="#00d4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </div>
-        Tienes datos dispersos pero no los estás usando para tomar decisiones
-      </div>
+  <div class="hero-row">
+    <div class="hero-cell hero-cell--lead">
+      <div class="hero-cell__tag">00 — En días, no meses</div>
+      <p class="hero-sub">
+        Dashboards, <strong>automatización y agentes inteligentes</strong> para empresas que quieren dejar de operar a ciegas y decidir con información real.
+      </p>
     </div>
 
-    <div class="hero-actions">
+    <div class="hero-cell">
+      <div class="hero-cell__tag">¿Reconoces tu empresa?</div>
+      <ol class="hero-list">
+        <li><span>01</span>Tu información vive en Excel y nadie sabe qué pasa en tiempo real.</li>
+        <li><span>02</span>Tu equipo pierde horas en reportes manuales que podrían ser automáticos.</li>
+        <li><span>03</span>Tienes datos dispersos que no se usan para decidir.</li>
+      </ol>
+    </div>
+
+    <div class="hero-cell hero-cell--cta">
       <a href="https://wa.me/573124942672?text=Hola%20Juan%20Camilo%2C%20quiero%20saber%20c%C3%B3mo%20organizar%20mis%20datos%20y%20automatizar%20mi%20operaci%C3%B3n"
-         class="btn btn--primary" target="_blank">
+         class="btn btn--primary btn--block" target="_blank">
         Muéstrame cómo en 30 minutos
-        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-          <path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+          <path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
         </svg>
       </a>
-      <a href="#portafolio" class="btn btn--ghost">Ver resultados reales</a>
+      <a href="#portafolio" class="btn btn--ghost btn--block">Ver resultados reales</a>
     </div>
+  </div>
 
-    <div class="hero-stats">
-      <div class="stat">
-        <div class="stat__num">93<span class="accent">%</span></div>
-        <div class="stat__label">menos tiempo en procesos manuales</div>
-      </div>
-      <div class="stat">
-        <div class="stat__num">8<span class="accent">+</span></div>
-        <div class="stat__label">años construyendo soluciones de datos</div>
-      </div>
-      <div class="stat">
-        <div class="stat__num">25<span class="accent">+</span></div>
-        <div class="stat__label">proyectos entregados y en producción</div>
-      </div>
+  <div class="hero-stats">
+    <div class="stat">
+      <div class="stat__num">93<span class="accent">%</span></div>
+      <div class="stat__label">menos tiempo en procesos manuales</div>
+    </div>
+    <div class="stat">
+      <div class="stat__num">8<span class="accent">+</span></div>
+      <div class="stat__label">años construyendo soluciones de datos</div>
+    </div>
+    <div class="stat">
+      <div class="stat__num">25<span class="accent">+</span></div>
+      <div class="stat__label">proyectos entregados y en producción</div>
     </div>
   </div>
 </section>
@@ -745,7 +753,7 @@
      FOOTER
 ══════════════════════════════════ -->
 <footer>
-  <div class="f-logo">D<span class="apostrophe">'</span>LOGIA</div>
+  <div class="f-logo" translate="no">D<span class="apostrophe">'</span>LOGIA</div>
   <div class="f-socials">
     <a href="https://wa.me/573124942672" target="_blank" aria-label="WhatsApp">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
