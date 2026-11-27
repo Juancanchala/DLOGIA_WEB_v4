@@ -81,6 +81,16 @@ export function initReveal() {
     el.classList.add('reveal');
     io.observe(el);
   });
+
+  // Process timeline: fill the bar once it scrolls into view
+  document.querySelectorAll('.proc-grid').forEach(el => {
+    const tio = new IntersectionObserver(([e]) => {
+      if (!e.isIntersecting) return;
+      el.classList.add('visible');
+      tio.disconnect();
+    }, { threshold: 0.3 });
+    tio.observe(el);
+  });
 }
 
 // ── Counter animation ─────────────────────
@@ -204,7 +214,7 @@ function renderTestimonials() {
     card.className = 'testi-card';
     card.innerHTML = `
       <div class="testi-stars">${'<span class="testi-star">★</span>'.repeat(t.stars)}</div>
-      <p class="testi-text">"${t.text}"</p>
+      <p class="testi-text">${t.text}</p>
       <div class="testi-author">
         <div class="testi-avatar" style="background:${t.color};color:${t.textColor}">${getInitials(t.name)}</div>
         <div class="testi-info">

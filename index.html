@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="css/tokens.css?v=6">
   <link rel="stylesheet" href="css/nav.css?v=6">
   <link rel="stylesheet" href="css/hero.css?v=6">
-  <link rel="stylesheet" href="css/sections.css?v=7">
+  <link rel="stylesheet" href="css/sections.css?v=12">
   <link rel="stylesheet" href="css/chat.css?v=5">
   <link rel="stylesheet" href="css/agent-preview.css?v=1">
 </head>
@@ -286,53 +286,47 @@
   <div class="inner">
     <span class="stag">Qué resuelvo</span>
     <h2 class="stitle">Decisiones lentas, datos dispersos<br><em>y procesos manuales.</em></h2>
-    <p class="srv-subtitle">Lo organizamos, lo automatizamos y te damos control en tiempo real — sin depender de Excel ni de un equipo de datos.</p>
+    <p class="srv-subtitle">Lo organizamos, lo automatizamos y te damos control en tiempo real.</p>
 
     <div class="srv-grid">
-      <div class="srv-card">
-        <div class="srv-icon srv-icon--p">
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-            <rect x="2" y="2" width="7" height="7" rx="2" fill="#6c63ff"/>
-            <rect x="11" y="2" width="7" height="7" rx="2" fill="#6c63ff" opacity=".5"/>
-            <rect x="2" y="11" width="7" height="7" rx="2" fill="#6c63ff" opacity=".5"/>
-            <rect x="11" y="11" width="7" height="7" rx="2" fill="#6c63ff" opacity=".3"/>
-          </svg>
-        </div>
+      <article class="srv-card">
+        <div class="srv-head"><span class="srv-num">01</span><span class="srv-cat">Datos &amp; BI</span></div>
         <h3 class="srv-title">Panel de control ejecutivo</h3>
         <p class="srv-benefit">Ve tu negocio en tiempo real, no una semana después.</p>
-        <p class="srv-result">Tomamos tus datos — de Excel, CRM, ERP, lo que uses — y los convertimos en un panel actualizado donde ves ventas, operación y finanzas en tiempo real. Sin esperar que alguien prepare el informe. Sin discutir cuál es el número correcto.</p>
-        <p class="srv-ideal">👉 Ideal si tus reportes llegan tarde, vienen de varias fuentes o nadie en tu empresa confía en los datos.</p>
-        <p class="srv-tech">Pipelines ETL · Power BI · Airflow · PySpark · BigQuery · Microsoft Fabric</p>
-      </div>
+        <ul class="srv-list">
+          <li>Ventas, operación y finanzas en un solo panel</li>
+          <li>Conectado a tu Excel, CRM o ERP</li>
+          <li>Una sola versión del número</li>
+        </ul>
+        <p class="srv-ideal"><span>Ideal si</span>tus reportes llegan tarde o nadie confía en los datos.</p>
+        <div class="srv-tech"><span>Power BI</span><span>Airflow</span><span>PySpark</span><span>BigQuery</span><span>Fabric</span></div>
+      </article>
 
-      <div class="srv-card">
-        <div class="srv-icon srv-icon--t">
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-            <circle cx="10" cy="5" r="3" fill="#00d4aa"/>
-            <path d="M4 18c0-3.314 2.686-6 6-6s6 2.686 6 6" stroke="#00d4aa" stroke-width="1.5" stroke-linecap="round" fill="none"/>
-            <circle cx="16" cy="10" r="2" fill="#00d4aa" opacity=".5"/>
-          </svg>
-        </div>
+      <article class="srv-card">
+        <div class="srv-head"><span class="srv-num">02</span><span class="srv-cat">Automatización &amp; IA</span></div>
         <h3 class="srv-title">Automatización de procesos con IA</h3>
         <p class="srv-benefit">Elimina tareas manuales sin cambiar tu operación.</p>
-        <p class="srv-result">Identificamos las tareas que más tiempo consumen — facturación, clasificación, seguimientos, reportes — y las automatizamos para que tu equipo deje de copiar y pegar y se enfoque en lo que realmente genera valor. Sin cambiar todo tu sistema. Sin contratar más personas.</p>
-        <p class="srv-ideal">👉 Ideal si tu equipo repite tareas cada semana y siempre hay algo urgente que impide mejorar el proceso.</p>
-        <p class="srv-tech">LLMs · Agentes IA · LangChain · CrewAI · FastAPI · RPA · n8n</p>
-      </div>
+        <ul class="srv-list">
+          <li>Facturación, clasificación y reportes en automático</li>
+          <li>Agentes que trabajan sobre tus sistemas actuales</li>
+          <li>Sin contratar más personas</li>
+        </ul>
+        <p class="srv-ideal"><span>Ideal si</span>tu equipo repite las mismas tareas cada semana.</p>
+        <div class="srv-tech"><span>LLMs</span><span>LangChain</span><span>CrewAI</span><span>n8n</span><span>FastAPI</span></div>
+      </article>
 
-      <div class="srv-card">
-        <div class="srv-icon srv-icon--c">
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-            <path d="M3 14l4-4 3 3 4-5 3 3" stroke="#ff6b6b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-            <rect x="2" y="2" width="16" height="16" rx="3" stroke="#ff6b6b" stroke-width="1.2" fill="none" opacity=".4"/>
-          </svg>
-        </div>
+      <article class="srv-card">
+        <div class="srv-head"><span class="srv-num">03</span><span class="srv-cat">Estrategia</span></div>
         <h3 class="srv-title">Diagnóstico y plan de acción</h3>
-        <p class="srv-benefit">Ten claridad total sobre qué hacer con tus datos y por dónde empezar.</p>
-        <p class="srv-result">Auditamos cómo está tu operación hoy, identificamos cuellos de botella y te entregamos un plan claro: qué implementar, en qué orden y qué impacto tendrá en tiempo y dinero.</p>
-        <p class="srv-ideal">👉 Ideal si quieres mejorar con datos pero no tienes claridad de por dónde empezar o tienes iniciativas que no avanzan.</p>
-        <p class="srv-tech">Auditoría de madurez · KPIs · Arquitectura · Roadmap · Lean Six Sigma</p>
-      </div>
+        <p class="srv-benefit">Claridad sobre qué hacer con tus datos y por dónde empezar.</p>
+        <ul class="srv-list">
+          <li>Auditoría de cómo opera tu empresa hoy</li>
+          <li>Cuellos de botella identificados</li>
+          <li>Plan priorizado por impacto en tiempo y dinero</li>
+        </ul>
+        <p class="srv-ideal"><span>Ideal si</span>quieres usar tus datos pero no sabes por dónde empezar.</p>
+        <div class="srv-tech"><span>Madurez de datos</span><span>KPIs</span><span>Roadmap</span><span>Lean Six Sigma</span></div>
+      </article>
     </div>
   </div>
 </section>
@@ -719,9 +713,12 @@
 <section class="section" id="contacto">
   <div class="cta-glow"></div>
   <div class="cta-inner">
-    <h2 class="cta-title">¿Sigues operando con<br><em>datos dispersos?</em></h2>
-    <p class="cta-promise"><strong>En 30 minutos te digo exactamente</strong> cómo organizar tus datos y automatizar tu operación con IA.</p>
-    <p class="cta-detail">Sin tecnicismos. Sin compromiso. Con un diagnóstico real de tu situación.</p>
+    <h2 class="cta-title">¿Sigues operando<br>con <em>datos dispersos?</em></h2>
+    <div class="cta-body">
+    <div>
+      <p class="cta-promise"><strong>En 30 minutos te digo exactamente</strong> cómo organizar tus datos y automatizar tu operación.</p>
+      <p class="cta-detail">Sin tecnicismos · Sin compromiso · Diagnóstico real</p>
+    </div>
 
     <div class="cta-actions">
       <a href="https://wa.me/573124942672?text=Hola%20Juan%20Camilo%2C%20quiero%20los%2030%20minutos%20de%20diagn%C3%B3stico%20gratuito"
@@ -732,6 +729,7 @@
         Quiero mi diagnóstico de 30 min
       </a>
       <a href="mailto:contacto.dlogia@gmail.com" class="btn btn--ghost">Escríbeme por email</a>
+    </div>
     </div>
 
     <div class="contact-row">
@@ -765,7 +763,7 @@
       <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
     </a>
   </div>
-  <div class="f-copy">© 2025 D'LOGIA · Datos, Lógica & Inteligencia Artificial</div>
+  <div class="f-copy">© 2026 D'LOGIA · Datos, Lógica & Inteligencia Artificial</div>
 </footer>
 
 
@@ -907,7 +905,7 @@
 
 
 <!-- Scripts (ES modules) -->
-<script type="module" src="js/main.js?v=5"></script>
+<script type="module" src="js/main.js?v=7"></script>
 
 </body>
 </html>

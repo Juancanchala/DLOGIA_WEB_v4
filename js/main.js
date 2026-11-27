@@ -6,7 +6,7 @@
 import { initParticles }    from './particles.js';
 import { initChat }          from './chat.js';
 import { initAgentPreview }  from './agent-preview.js';
-import { initNav, initReveal, initCounters, initFilters, initTestimonials } from './ui.js';
+import { initNav, initReveal, initCounters, initFilters, initTestimonials } from './ui.js?v=7';
 
 document.addEventListener('DOMContentLoaded', () => {
   initNav();
